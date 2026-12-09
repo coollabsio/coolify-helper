@@ -1,1 +1,121 @@
-{}
+{
+	"buildx": {
+		"latest": {
+			"version": "0.39.1",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.linux-amd64",
+					"size": 68296864,
+					"sha256": "903090816da68f8bc1a2ff5346dd163a5adacfce4548d003c75df42cd47a9bf4"
+				},
+				"linux/arm64": {
+					"url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.linux-arm64",
+					"size": 63570080,
+					"sha256": "05c88e0f9152825e609a1cdb391faf14d5f94d23d071eaecb87bae69d98da8b8"
+				}
+			}
+		}
+	},
+	"compose": {
+		"latest": {
+			"version": "5.8.1",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-x86_64",
+					"size": 33692701,
+					"sha256": "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359"
+				},
+				"linux/arm64": {
+					"url": "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-aarch64",
+					"size": 31400799,
+					"sha256": "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce"
+				}
+			}
+		}
+	},
+	"docker": {
+		"latest": {
+			"version": "29.10.1",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://download.docker.com/linux/static/stable/x86_64/docker-29.10.1.tgz",
+					"size": 78759647,
+					"sha256": "061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962"
+				},
+				"linux/arm64": {
+					"url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz",
+					"size": 70732729,
+					"sha256": "a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e"
+				}
+			}
+		}
+	},
+	"mise": {
+		"latest": {
+			"version": "2026.12.3",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-linux-x64-musl",
+					"size": 185424440,
+					"sha256": "d5fb8e67b90dcb2554a949e211fd1d875e191d33f8cd3b772e07c18dbd01b9b1"
+				},
+				"linux/arm64": {
+					"url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-linux-arm64-musl",
+					"size": 174839688,
+					"sha256": "590b46a1cf5df193861be875e047cdc280a9381ee10a2cee5daf67b7c94bebb8"
+				}
+			}
+		}
+	},
+	"nixpacks": {
+		"latest": {
+			"version": "1.41.0",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://github.com/railwayapp/nixpacks/releases/download/v1.41.0/nixpacks-v1.41.0-x86_64-unknown-linux-musl.tar.gz",
+					"size": 3717141,
+					"sha256": "0f55de7874507b9cf7502113120bd96f2ab6979f78d10eaf2eb2ade9207b3af6"
+				},
+				"linux/arm64": {
+					"url": "https://github.com/railwayapp/nixpacks/releases/download/v1.41.0/nixpacks-v1.41.0-aarch64-unknown-linux-musl.tar.gz",
+					"size": 4111227,
+					"sha256": "912bd02dd2bb6f9c3a9ed965fe8a68b4aa318dc7a2546e2eca6f2806a894ba39"
+				}
+			}
+		}
+	},
+	"pack": {
+		"latest": {
+			"version": "0.40.11",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-linux.tgz",
+					"size": 11200796,
+					"sha256": "280a53ff6526f1aa26cc903b5c5aab515afef25e3d7abac977fe193331d3b301"
+				},
+				"linux/arm64": {
+					"url": "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-linux-arm64.tgz",
+					"size": 9991034,
+					"sha256": "3f8ccaacd512a203849944b3591f19f3ec5994188203386cb0f7abfb5fa93c56"
+				}
+			}
+		}
+	},
+	"railpack": {
+		"latest": {
+			"version": "0.46.1",
+			"platforms": {
+				"linux/amd64": {
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.1/railpack-v0.46.1-x86_64-unknown-linux-musl.tar.gz",
+					"size": 9072562,
+					"sha256": "3430e5a918f53b8a55aa3a9ee7f8265c1438947ecc587bc7491397cf1d372a60"
+				},
+				"linux/arm64": {
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.1/railpack-v0.46.1-arm64-unknown-linux-musl.tar.gz",
+					"size": 8187044,
+					"sha256": "caec7d54b001862d87df480fe6b1d27991bc91910c16dfbc4cb4e65179d355ba"
+				}
+			}
+		}
+	}
+}
