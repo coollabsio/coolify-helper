@@ -26,3 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Remove the `next` and `<version>-next` image tags, prereleases and the moving `preview` tag take their place
 - Remove the image tag of every platform, such as `1.0.19-amd64`, the version tag picks the platform
+
+### Fixed
+
+- Update Railpack from 0.43.0 to [0.44.0](https://github.com/railwayapp/railpack/releases/tag/v0.44.0) and mise from 2026.10.14 to 2026.11.12, so a Railpack build with `--no-cache`, such as `Redeploy (without cache)` in Coolify, runs every build step again instead of using cached steps ([coollabsio/coolify#12872](https://github.com/coollabsio/coolify/issues/12872))
