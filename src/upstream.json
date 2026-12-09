@@ -52,17 +52,17 @@
 	},
 	"mise": {
 		"latest": {
-			"version": "2026.10.14",
+			"version": "2026.11.12",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/jdx/mise/releases/download/v2026.10.14/mise-v2026.10.14-linux-x64-musl",
-					"size": 151164336,
-					"sha256": "b0e388c8014f9ac14a5ddf7a4042b0db28043f7f9ce485ffc2521bff02247f8e"
+					"url": "https://github.com/jdx/mise/releases/download/v2026.11.12/mise-v2026.11.12-linux-x64-musl",
+					"size": 173954712,
+					"sha256": "0c4c697240b178ac8bf4f5e25824fc25d04a47a700f79721cfd1b1fd83c1c905"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/jdx/mise/releases/download/v2026.10.14/mise-v2026.10.14-linux-arm64-musl",
-					"size": 146334592,
-					"sha256": "c71eec4d0015f6ced74ac9d5cd755b56674df04e899d0d1566d533c95511ae6c"
+					"url": "https://github.com/jdx/mise/releases/download/v2026.11.12/mise-v2026.11.12-linux-arm64-musl",
+					"size": 163880160,
+					"sha256": "aab2e24388543a9bd7d804585d0f129708afe68a3c6bc1020c0c90d3214c6eac"
 				}
 			}
 		}
@@ -103,17 +103,17 @@
 	},
 	"railpack": {
 		"latest": {
-			"version": "0.43.0",
+			"version": "0.44.0",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/railwayapp/railpack/releases/download/v0.43.0/railpack-v0.43.0-x86_64-unknown-linux-musl.tar.gz",
-					"size": 8857620,
-					"sha256": "248a8f60f36854aabed6124113631078a802de3461660855fc4de9c26065c1fb"
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.44.0/railpack-v0.44.0-x86_64-unknown-linux-musl.tar.gz",
+					"size": 8870011,
+					"sha256": "50b55b6762321c4eb2a2b8850ea0ffcb70b3250f1a2b15519b4901b17ce09411"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/railwayapp/railpack/releases/download/v0.43.0/railpack-v0.43.0-arm64-unknown-linux-musl.tar.gz",
-					"size": 7989638,
-					"sha256": "732ece14eb4f4676a43ebba19431f954edf7b130acb76159ef0f2ff86ac42ac9"
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.44.0/railpack-v0.44.0-arm64-unknown-linux-musl.tar.gz",
+					"size": 8003474,
+					"sha256": "8f0d88077cf903faeaa463db192221900609f5d7c89d9430d9c3a0800479d18f"
 				}
 			}
 		}

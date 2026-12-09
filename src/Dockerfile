@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Set by scripts/check-upstream.sh
-ARG RAILPACK_VERSION=0.43.0
+ARG RAILPACK_VERSION=0.44.0
 
 # Dependencies
 # https://hub.docker.com/_/alpine/tags?name=3.24.4
