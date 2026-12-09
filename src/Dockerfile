@@ -14,9 +14,9 @@ ARG PACK_VERSION=0.40.10
 # https://github.com/railwayapp/nixpacks/releases
 ARG NIXPACKS_VERSION=1.41.0
 # https://github.com/railwayapp/railpack/releases
-ARG RAILPACK_VERSION=0.43.0
+ARG RAILPACK_VERSION=0.44.0
 # https://github.com/jdx/mise/releases — must match the version pinned at that railpack tag (https://raw.githubusercontent.com/railwayapp/railpack/v${RAILPACK_VERSION}/core/mise/version.txt)
-ARG MISE_VERSION=2026.10.14
+ARG MISE_VERSION=2026.11.12
 
 FROM ${MINIO_CLIENT_IMAGE} AS minio-client
 
@@ -46,14 +46,14 @@ e25d5cd675092bb5d1d03632fdc46cdf3fede7b514dc5f023a105e00d3ce5ad4  docker-buildx-
 3b83b3731916ba433feccaaa689fe5bcdc81c641d92c8e6c2ea865dfa141c97a  docker-buildx-arm64
 47737f4236e6d3ccea7291995203f8f018058783b4c3a9469119811a0b5db8c0  docker-compose-amd64
 42cfa75f51ad0ccf290bad37899e0038a8c10a0069e85233ecc1d53e3ff1347d  docker-compose-arm64
-b0e388c8014f9ac14a5ddf7a4042b0db28043f7f9ce485ffc2521bff02247f8e  mise-amd64
-c71eec4d0015f6ced74ac9d5cd755b56674df04e899d0d1566d533c95511ae6c  mise-arm64
+0c4c697240b178ac8bf4f5e25824fc25d04a47a700f79721cfd1b1fd83c1c905  mise-amd64
+aab2e24388543a9bd7d804585d0f129708afe68a3c6bc1020c0c90d3214c6eac  mise-arm64
 0f55de7874507b9cf7502113120bd96f2ab6979f78d10eaf2eb2ade9207b3af6  nixpacks-amd64.tgz
 912bd02dd2bb6f9c3a9ed965fe8a68b4aa318dc7a2546e2eca6f2806a894ba39  nixpacks-arm64.tgz
 687c3616e21824a449b56d4f989613ca68c921c6cce670b4de4459b025233806  pack-amd64.tgz
 9a294abb0576fd95e19a009b3f9d5f5aa9fecdc2d7da7fa05e7e1e94f5085d77  pack-arm64.tgz
-248a8f60f36854aabed6124113631078a802de3461660855fc4de9c26065c1fb  railpack-amd64.tgz
-732ece14eb4f4676a43ebba19431f954edf7b130acb76159ef0f2ff86ac42ac9  railpack-arm64.tgz
+50b55b6762321c4eb2a2b8850ea0ffcb70b3250f1a2b15519b4901b17ce09411  railpack-amd64.tgz
+8f0d88077cf903faeaa463db192221900609f5d7c89d9430d9c3a0800479d18f  railpack-arm64.tgz
 EOF
 
 RUN case "${TARGETARCH}" in \
