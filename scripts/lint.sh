@@ -2,14 +2,14 @@
 set -euo pipefail
 
 OPTION="$*"
-# https://github.com/hadolint/hadolint/releases/tag/v2.15.1
-HADOLINT=hadolint/hadolint:v2.15.1
-# https://github.com/koalaman/shellcheck/releases/tag/v0.11.0
-SHELLCHECK=koalaman/shellcheck:v0.11.0
-# https://github.com/mvdan/sh/releases/tag/v3.14.1
-SHFMT=mvdan/shfmt:v3.14.1
-# https://github.com/jdx/jactionlint/releases/tag/v2.5.0
-JACTIONLINT=ghcr.io/jdx/jactionlint:2.5.0
+# https://github.com/hadolint/hadolint/releases/tag/v2.16.1
+HADOLINT=hadolint/hadolint:v2.16.1
+# https://github.com/koalaman/shellcheck/releases/tag/v0.12.0
+SHELLCHECK=koalaman/shellcheck:v0.12.0
+# https://github.com/mvdan/sh/releases/tag/v3.15.0
+SHFMT=mvdan/shfmt:v3.15.0
+# https://github.com/jdx/jactionlint/releases/tag/v2.7.1
+JACTIONLINT=ghcr.io/jdx/jactionlint:2.7.1
 # https://github.com/editorconfig-checker/editorconfig-checker/releases/tag/v4.0.2
 EDITORCONFIG_CHECKER=mstruebing/editorconfig-checker:4.0.2
 
