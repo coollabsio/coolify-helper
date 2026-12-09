@@ -1,68 +1,68 @@
 {
 	"buildx": {
 		"latest": {
-			"version": "0.39.0",
+			"version": "0.39.1",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/docker/buildx/releases/download/v0.39.0/buildx-v0.39.0.linux-amd64",
+					"url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.linux-amd64",
 					"size": 68296864,
-					"sha256": "5fb31a097304fbf6dd4038649a0decf32c2b9510e4047acd7d68b9d700c46194"
+					"sha256": "903090816da68f8bc1a2ff5346dd163a5adacfce4548d003c75df42cd47a9bf4"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/docker/buildx/releases/download/v0.39.0/buildx-v0.39.0.linux-arm64",
+					"url": "https://github.com/docker/buildx/releases/download/v0.39.1/buildx-v0.39.1.linux-arm64",
 					"size": 63570080,
-					"sha256": "722cdcdfdd6f3fb943fa1ba75102d057feb18ba72aab93b1b0a8cf2b2b48a25f"
+					"sha256": "05c88e0f9152825e609a1cdb391faf14d5f94d23d071eaecb87bae69d98da8b8"
 				}
 			}
 		}
 	},
 	"compose": {
 		"latest": {
-			"version": "5.7.1",
+			"version": "5.8.1",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/docker/compose/releases/download/v5.7.1/docker-compose-linux-x86_64",
-					"size": 33952322,
-					"sha256": "af426722a8af5de812fcee30cc1c39f0639f5f723cbadefb25e5d4db054064cf"
+					"url": "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-x86_64",
+					"size": 33692701,
+					"sha256": "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/docker/compose/releases/download/v5.7.1/docker-compose-linux-aarch64",
-					"size": 31694371,
-					"sha256": "f2f49f903240895fa764c0dca3a14548b754ad9426f6b609ccaf55ec5a3aa2a5"
+					"url": "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-linux-aarch64",
+					"size": 31400799,
+					"sha256": "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce"
 				}
 			}
 		}
 	},
 	"docker": {
 		"latest": {
-			"version": "29.9.3",
+			"version": "29.10.1",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://download.docker.com/linux/static/stable/x86_64/docker-29.9.3.tgz",
-					"size": 86360685,
-					"sha256": "3fb5d1f13014c18cc54945bc177c58a9056a482dada031e17d12cf2e6922c973"
+					"url": "https://download.docker.com/linux/static/stable/x86_64/docker-29.10.1.tgz",
+					"size": 78759647,
+					"sha256": "061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962"
 				},
 				"linux/arm64": {
-					"url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.9.3.tgz",
-					"size": 77933624,
-					"sha256": "1b27fd739378ef938401e81ce5afb73b7ad7432d4f598814a9ff5f826bb464d2"
+					"url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz",
+					"size": 70732729,
+					"sha256": "a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e"
 				}
 			}
 		}
 	},
 	"mise": {
 		"latest": {
-			"version": "2026.11.12",
+			"version": "2026.12.3",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/jdx/mise/releases/download/v2026.11.12/mise-v2026.11.12-linux-x64-musl",
-					"size": 173954712,
-					"sha256": "0c4c697240b178ac8bf4f5e25824fc25d04a47a700f79721cfd1b1fd83c1c905"
+					"url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-linux-x64-musl",
+					"size": 185424440,
+					"sha256": "d5fb8e67b90dcb2554a949e211fd1d875e191d33f8cd3b772e07c18dbd01b9b1"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/jdx/mise/releases/download/v2026.11.12/mise-v2026.11.12-linux-arm64-musl",
-					"size": 163880160,
-					"sha256": "aab2e24388543a9bd7d804585d0f129708afe68a3c6bc1020c0c90d3214c6eac"
+					"url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-linux-arm64-musl",
+					"size": 174839688,
+					"sha256": "590b46a1cf5df193861be875e047cdc280a9381ee10a2cee5daf67b7c94bebb8"
 				}
 			}
 		}
@@ -103,17 +103,17 @@
 	},
 	"railpack": {
 		"latest": {
-			"version": "0.44.0",
+			"version": "0.46.1",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/railwayapp/railpack/releases/download/v0.44.0/railpack-v0.44.0-x86_64-unknown-linux-musl.tar.gz",
-					"size": 8870011,
-					"sha256": "50b55b6762321c4eb2a2b8850ea0ffcb70b3250f1a2b15519b4901b17ce09411"
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.1/railpack-v0.46.1-x86_64-unknown-linux-musl.tar.gz",
+					"size": 9072562,
+					"sha256": "3430e5a918f53b8a55aa3a9ee7f8265c1438947ecc587bc7491397cf1d372a60"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/railwayapp/railpack/releases/download/v0.44.0/railpack-v0.44.0-arm64-unknown-linux-musl.tar.gz",
-					"size": 8003474,
-					"sha256": "8f0d88077cf903faeaa463db192221900609f5d7c89d9430d9c3a0800479d18f"
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.1/railpack-v0.46.1-arm64-unknown-linux-musl.tar.gz",
+					"size": 8187044,
+					"sha256": "caec7d54b001862d87df480fe6b1d27991bc91910c16dfbc4cb4e65179d355ba"
 				}
 			}
 		}

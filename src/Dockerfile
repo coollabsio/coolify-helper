@@ -1,16 +1,16 @@
 # syntax=docker/dockerfile:1
 
 # Set by scripts/check-upstream.sh
-ARG RAILPACK_VERSION=0.44.0
+ARG RAILPACK_VERSION=0.46.1
 
 # Dependencies
 # https://hub.docker.com/_/alpine/tags?name=3.24.4
 ARG BASE_IMAGE=docker.io/library/alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
 ARG DISTRO=alpine-3.24
 # https://github.com/pgsty/mc/releases
-ARG MINIO_CLIENT_VERSION=RELEASE.2026-11-12T00-00-00Z
+ARG MINIO_CLIENT_VERSION=RELEASE.2026-12-07T07-00-00Z
 # https://hub.docker.com/r/pgsty/mc/tags
-ARG MINIO_CLIENT_IMAGE=docker.io/pgsty/mc:${MINIO_CLIENT_VERSION}@sha256:b532278b7a3747dbab6fe45eebb40a653efa704e6758e24e9d9ec54fc96c1800
+ARG MINIO_CLIENT_IMAGE=docker.io/pgsty/mc:${MINIO_CLIENT_VERSION}@sha256:a06865b0188e26e91e710f38ade6025c71de209a90035607822f1518f949e6b9
 
 # Set by the build workflow
 ARG IMAGE_VERSION
