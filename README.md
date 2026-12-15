@@ -9,7 +9,6 @@ The home of the Coolify helper container. Coolify uses it during various operati
 | Docker CLI     | [docker/cli](https://github.com/docker/cli)                             |
 | Docker Compose | [docker/compose](https://github.com/docker/compose)                     |
 | Docker Buildx  | [docker/buildx](https://github.com/docker/buildx)                       |
-| Pack           | [buildpacks/pack](https://github.com/buildpacks/pack)                   |
 | Nixpacks       | [railwayapp/nixpacks](https://github.com/railwayapp/nixpacks)           |
 | Railpack       | [railwayapp/railpack](https://github.com/railwayapp/railpack)           |
 | mise           | [jdx/mise](https://github.com/jdx/mise)                                 |

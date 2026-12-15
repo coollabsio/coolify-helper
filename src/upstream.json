@@ -84,23 +84,6 @@
 			}
 		}
 	},
-	"pack": {
-		"latest": {
-			"version": "0.41.0",
-			"platforms": {
-				"linux/amd64": {
-					"url": "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-linux.tgz",
-					"size": 11648157,
-					"sha256": "bfe7d0d2db7516eb1dd3d17a001746cd11e5ac2263f097ca43987fe32f69ed30"
-				},
-				"linux/arm64": {
-					"url": "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-linux-arm64.tgz",
-					"size": 10415331,
-					"sha256": "a8748679a55805b80571da062e4743aec09b4ddcc91239be39298a8062d25fe4"
-				}
-			}
-		}
-	},
 	"railpack": {
 		"latest": {
 			"version": "0.46.1",

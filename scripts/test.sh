@@ -33,11 +33,10 @@ check_versions() {
 	check_version docker docker --version
 	check_version compose docker compose version
 	check_version buildx docker buildx version
-	check_version pack pack --version
 	check_version nixpacks nixpacks --version
 	check_version railpack railpack --version
 	check_version mise "/tmp/railpack/mise/mise-$(pinned mise)" --version
-	ok "docker, compose, buildx, pack, nixpacks, railpack and mise print the versions src/upstream.json pins"
+	ok "docker, compose, buildx, nixpacks, railpack and mise print the versions src/upstream.json pins"
 }
 
 check_railpack() {

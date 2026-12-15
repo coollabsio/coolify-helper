@@ -3,7 +3,7 @@ set -euo pipefail
 
 OPTION="$*"
 PLATFORMS='linux/amd64,linux/arm64'
-NAMES='buildx=Docker Buildx,compose=Docker Compose,docker=Docker,mise=mise,nixpacks=Nixpacks,pack=pack,railpack=Railpack'
+NAMES='buildx=Docker Buildx,compose=Docker Compose,docker=Docker,mise=mise,nixpacks=Nixpacks,railpack=Railpack'
 SIGNER_WORKFLOWS='buildx=docker/github-builder/.github/workflows/bake.yml,compose=docker/github-builder/.github/workflows/bake.yml,mise=jdx/mise/.github/workflows/release.yml'
 IMMUTABLE_RELEASES='mise,railpack'
 CHANGE_DIRECTORY=.changes
