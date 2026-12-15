@@ -35,17 +35,17 @@
 	},
 	"docker": {
 		"latest": {
-			"version": "29.10.1",
+			"version": "29.10.2",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://download.docker.com/linux/static/stable/x86_64/docker-29.10.1.tgz",
-					"size": 78759647,
-					"sha256": "061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962"
+					"url": "https://download.docker.com/linux/static/stable/x86_64/docker-29.10.2.tgz",
+					"size": 78853339,
+					"sha256": "6813af07af22b513006ef8c5a06ce9de8e19342274fdd300999ebd11ef5501d9"
 				},
 				"linux/arm64": {
-					"url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz",
-					"size": 70732729,
-					"sha256": "a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e"
+					"url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.2.tgz",
+					"size": 70818434,
+					"sha256": "99b00c61e432feedd1c723fb95c9d8b639e7d46948d527346764f467611d205f"
 				}
 			}
 		}
@@ -86,17 +86,17 @@
 	},
 	"pack": {
 		"latest": {
-			"version": "0.40.11",
+			"version": "0.41.0",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-linux.tgz",
-					"size": 11200796,
-					"sha256": "280a53ff6526f1aa26cc903b5c5aab515afef25e3d7abac977fe193331d3b301"
+					"url": "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-linux.tgz",
+					"size": 11648157,
+					"sha256": "bfe7d0d2db7516eb1dd3d17a001746cd11e5ac2263f097ca43987fe32f69ed30"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.11-linux-arm64.tgz",
-					"size": 9991034,
-					"sha256": "3f8ccaacd512a203849944b3591f19f3ec5994188203386cb0f7abfb5fa93c56"
+					"url": "https://github.com/buildpacks/pack/releases/download/v0.41.0/pack-v0.41.0-linux-arm64.tgz",
+					"size": 10415331,
+					"sha256": "a8748679a55805b80571da062e4743aec09b4ddcc91239be39298a8062d25fe4"
 				}
 			}
 		}
