@@ -43,7 +43,6 @@ RUN version() { jq -r --arg tool "$1" '.[$tool].latest.version' upstream.json; }
         "generic|docker|$(version docker)|Apache-2.0|docker:docker|/usr/bin/docker" \
         "generic|compose|$(version compose)|Apache-2.0|docker:compose|/root/.docker/cli-plugins/docker-compose" \
         "generic|buildx|$(version buildx)|Apache-2.0|docker:buildx|/root/.docker/cli-plugins/docker-buildx" \
-        "generic|pack|$(version pack)|Apache-2.0|buildpacks:pack|/usr/local/bin/pack" \
         "generic|nixpacks|$(version nixpacks)|MIT|railway:nixpacks|/usr/local/bin/nixpacks" \
         "generic|railpack|$(version railpack)|MIT|railway:railpack|/usr/local/bin/railpack" \
         "generic|mise|$(version mise)|MIT|jdx:mise|/tmp/railpack/mise/mise-$(version mise)" \
