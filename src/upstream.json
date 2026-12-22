@@ -52,17 +52,17 @@
 	},
 	"mise": {
 		"latest": {
-			"version": "2026.12.3",
+			"version": "2026.12.12",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-linux-x64-musl",
-					"size": 185424440,
-					"sha256": "d5fb8e67b90dcb2554a949e211fd1d875e191d33f8cd3b772e07c18dbd01b9b1"
+					"url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-linux-x64-musl",
+					"size": 196305968,
+					"sha256": "7b130a79144013d061e64ad7fd18815a261ad94b78ee5ab42eb750a5d2160dce"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/jdx/mise/releases/download/v2026.12.3/mise-v2026.12.3-linux-arm64-musl",
-					"size": 174839688,
-					"sha256": "590b46a1cf5df193861be875e047cdc280a9381ee10a2cee5daf67b7c94bebb8"
+					"url": "https://github.com/jdx/mise/releases/download/v2026.12.12/mise-v2026.12.12-linux-arm64-musl",
+					"size": 186135232,
+					"sha256": "946ad6dbc98774366e8e5000e1e5b78a099163d0dd8a45a9e178ece8195a01e4"
 				}
 			}
 		}
@@ -86,17 +86,17 @@
 	},
 	"railpack": {
 		"latest": {
-			"version": "0.46.1",
+			"version": "0.46.2",
 			"platforms": {
 				"linux/amd64": {
-					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.1/railpack-v0.46.1-x86_64-unknown-linux-musl.tar.gz",
-					"size": 9072562,
-					"sha256": "3430e5a918f53b8a55aa3a9ee7f8265c1438947ecc587bc7491397cf1d372a60"
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.2/railpack-v0.46.2-x86_64-unknown-linux-musl.tar.gz",
+					"size": 9127725,
+					"sha256": "95342c705a29a0bed31108d03726dbdfb9d4e128464926e13430ce2cf3ebca6c"
 				},
 				"linux/arm64": {
-					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.1/railpack-v0.46.1-arm64-unknown-linux-musl.tar.gz",
-					"size": 8187044,
-					"sha256": "caec7d54b001862d87df480fe6b1d27991bc91910c16dfbc4cb4e65179d355ba"
+					"url": "https://github.com/railwayapp/railpack/releases/download/v0.46.2/railpack-v0.46.2-arm64-unknown-linux-musl.tar.gz",
+					"size": 8234557,
+					"sha256": "0b78b33ae8c3331a8442a0956959dea3b5febda0de1525d8c088c7544c779984"
 				}
 			}
 		}
